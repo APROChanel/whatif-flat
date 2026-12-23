@@ -1,0 +1,10 @@
+{
+  "name": "whatif",
+  "version": "1.0.0",
+  "description": "Create What-If Flat shorts from a brief using the APROChanel animation kit.",
+  "author": {"name": "APROChanel", "url": "https://github.com/APROChanel"},
+  "homepage": "https://github.com/APROChanel/whatif-flat",
+  "repository": "https://github.com/APROChanel/whatif-flat",
+  "keywords": ["animation", "canvas", "what-if", "thai", "lemo-opuscar"],
+  "license": "MIT"
+}

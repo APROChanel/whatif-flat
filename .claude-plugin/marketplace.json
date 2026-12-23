@@ -1,0 +1,13 @@
+{
+  "name": "aprochanel",
+  "owner": { "name": "APROChanel", "url": "https://github.com/APROChanel" },
+  "metadata": { "description": "Animation skills for Claude Code by APROChanel." },
+  "plugins": [
+    {
+      "name": "whatif",
+      "source": "./plugin",
+      "version": "1.0.0",
+      "description": "What-If Flat. Direct, draw and check short animated stories with articulated Canvas puppets and optional Blender plates."
+    }
+  ]
+}
